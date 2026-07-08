@@ -1,0 +1,317 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+
+body{
+
+    min-height:100vh;
+    background:linear-gradient(
+        135deg,
+        #d8f3dc,
+        #95d5b2
+    );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+
+/* Main Container */
+
+.container{
+
+    width:90%;
+    max-width:1000px;
+    padding:30px;
+
+}
+
+
+
+/* Input Page Card */
+
+.card,
+.result-card{
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:35px;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,0.15);
+
+}
+
+
+
+/* Heading */
+
+h1{
+
+    text-align:center;
+
+    color:#1b4332;
+
+    margin-bottom:15px;
+
+}
+
+
+h2{
+
+    color:#2d6a4f;
+
+    margin-bottom:20px;
+
+}
+
+
+p{
+
+    color:#555;
+
+    line-height:1.6;
+
+}
+
+
+
+/* Form */
+
+.input-group{
+
+    margin:18px 0;
+
+}
+
+
+.input-group label{
+
+    display:block;
+
+    font-weight:600;
+
+    color:#1b4332;
+
+    margin-bottom:8px;
+
+}
+
+
+
+.input-group input{
+
+    width:100%;
+
+    padding:12px 15px;
+
+    border-radius:12px;
+
+    border:1px solid #ccc;
+
+    outline:none;
+
+    font-size:15px;
+
+}
+
+
+
+.input-group input:focus{
+
+    border-color:#2d6a4f;
+
+}
+
+
+
+/* Button */
+
+button,
+.btn{
+
+    display:block;
+
+    width:100%;
+
+    margin-top:25px;
+
+    padding:14px;
+
+    background:#2d6a4f;
+
+    color:white;
+
+    border:none;
+
+    border-radius:15px;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    text-align:center;
+
+    cursor:pointer;
+
+    text-decoration:none;
+
+    transition:0.3s;
+
+}
+
+
+
+button:hover,
+.btn:hover{
+
+    background:#1b4332;
+
+    transform:translateY(-3px);
+
+}
+
+
+
+/* Result Prediction */
+
+.prediction-box{
+
+    text-align:center;
+
+    background:#d8f3dc;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    margin:20px 0;
+
+}
+
+
+
+.crop-name{
+
+    color:#1b4332;
+
+    font-size:35px;
+
+}
+
+
+
+/* Information Cards */
+
+.info-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(
+        auto-fit,
+        minmax(250px,1fr)
+    );
+
+    gap:20px;
+
+}
+
+
+
+.info-box{
+
+    background:#f8fff9;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    border-left:5px solid #2d6a4f;
+
+    transition:0.3s;
+
+}
+
+
+
+.info-box:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,0.12);
+
+}
+
+
+
+.info-box h3{
+
+    color:#2d6a4f;
+
+    margin-bottom:10px;
+
+}
+
+
+
+.full-width{
+
+    grid-column:1/-1;
+
+}
+
+
+
+/* Error Box */
+
+.error-box{
+
+    background:#ffe5e5;
+
+    color:red;
+
+    padding:20px;
+
+    border-radius:15px;
+
+}
+
+
+
+/* Mobile Responsive */
+
+@media(max-width:600px){
+
+    .container{
+
+        width:95%;
+
+        padding:15px;
+
+    }
+
+
+    .card,
+    .result-card{
+
+        padding:20px;
+
+    }
+
+
+    .crop-name{
+
+        font-size:28px;
+
+    }
+
+}

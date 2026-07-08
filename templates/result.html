@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Crop Recommendation Result</title>
+
+    <!-- CSS Connection -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+    <div class="result-card">
+
+
+        <h1>
+            🌱 AI Smart Crop Recommendation System
+        </h1>
+
+
+
+        {% if error %}
+
+
+        <div class="error-box">
+
+            <h2>
+                ❌ Error
+            </h2>
+
+            <p>{{ error }}</p>
+
+        </div>
+
+
+        {% else %}
+
+
+
+        <div class="prediction-box">
+
+
+            <h2>
+                🌾 Recommended Crop
+            </h2>
+
+
+            <h1 class="crop-name">
+                {{ prediction }}
+            </h1>
+
+
+
+            {% if confidence %}
+
+            <p class="confidence">
+
+                Model Confidence:
+                <b>{{ confidence }}%</b>
+
+            </p>
+
+            {% endif %}
+
+
+        </div>
+
+
+
+
+
+        <div class="info-grid">
+
+
+
+            <div class="info-box">
+
+                <h3>🌱 Category</h3>
+
+                <p>{{ details.category }}</p>
+
+            </div>
+
+
+
+
+            <div class="info-box">
+
+                <h3>🌍 Suitable Soil</h3>
+
+                <p>{{ details.soil }}</p>
+
+            </div>
+
+
+
+
+
+            <div class="info-box">
+
+                <h3>🌦 Season</h3>
+
+                <p>{{ details.season }}</p>
+
+            </div>
+
+
+
+
+
+            <div class="info-box">
+
+                <h3>🌡 Temperature</h3>
+
+                <p>{{ details.temperature }}</p>
+
+            </div>
+
+
+
+
+
+            <div class="info-box">
+
+                <h3>💧 Water Requirement</h3>
+
+                <p>{{ details.water }}</p>
+
+            </div>
+
+
+
+
+
+            <div class="info-box">
+
+                <h3>⏳ Harvest Time</h3>
+
+                <p>{{ details.harvest }}</p>
+
+            </div>
+
+
+
+
+
+            <div class="info-box">
+
+                <h3>🧪 Essential Minerals</h3>
+
+                <p>{{ details.minerals }}</p>
+
+            </div>
+
+
+
+
+
+            <div class="info-box">
+
+                <h3>🌾 Fertilizer</h3>
+
+                <p>{{ details.fertilizer }}</p>
+
+            </div>
+
+
+
+
+
+            <div class="info-box full-width">
+
+
+                <h3>
+                    💡 Farming Tips
+                </h3>
+
+
+                <p>
+                    {{ details.tips }}
+                </p>
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+
+
+        {% endif %}
+
+
+
+
+        <a href="/" class="btn">
+
+            🔄 Predict Another Crop
+
+        </a>
+
+
+
+    </div>
+
+
+</div>
+
+
+
+</body>
+
+</html>
