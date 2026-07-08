@@ -167,7 +167,7 @@ The application predicts:
 ## 📸 Screenshots
 
 -prediction view
-![alt text](ss.png.png)
+![alt text](ss3.png.png)
 
 -result view
 ![alt text](ss2.png.png)
