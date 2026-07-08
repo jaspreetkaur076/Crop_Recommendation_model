@@ -80,7 +80,7 @@ Crop_recommendation/
 cd Crop_recommendation
 ```
 
-### 3. Create Virtual Environment (Optional)
+### 3. Create Virtual Environment
 
 Windows
 
@@ -164,24 +164,17 @@ The application predicts:
 - Mobile-friendly interface
 - Database integration
 - User authentication
-
----
-
 ## 📸 Screenshots
 
-Add screenshots here.
+-prediction view
+![alt text](ss.png.png)
 
-Example:
-
-```
-screenshots/
-│
-├── home.png
-├── prediction.png
-└── result.png
-```
+-result view
+![alt text](ss2.png.png)
 
 ---
+
+
 
 ## 📦 Requirements
 
@@ -195,10 +188,10 @@ pip install -r requirements.txt
 
 ## 👨‍💻 Author
 
-**Harman Kaur**
+**Jaspreet Kaur**
 
-GitHub:
-https://github.com/Harmankaur07
+GitHub: https://github.com/jaspreetkaur076/Crop_Recommendation_model
+
 
 ---
 
